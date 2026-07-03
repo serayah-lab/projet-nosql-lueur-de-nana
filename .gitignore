@@ -1,3 +1,5 @@
+# Secrets du projet
 config.py
+
 __pycache__/
 *.pyc
